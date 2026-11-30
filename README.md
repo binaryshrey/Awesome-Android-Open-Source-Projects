@@ -173,6 +173,10 @@
 
     - Native Android port of the KDE Connect Qt app 
     
+- [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger)
+
+    - Decentralized zero-storage RAM-only ephemeral P2P messenger over BitTorrent DHT (BEP-44) in pure C++20 and OpenGL ES 2.0.
+
 - [Proton Mail for Android](https://github.com/ProtonMail/android-mail)
 
     - ProtonMail Android app 
@@ -696,6 +700,10 @@
 
     
 ### :hammer_and_wrench: Tools
+
+- [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker)
+
+    - Rootless, PC-free Android & HyperOS debloater and background firewall with a built-in Wireless Debugging Auto-Bridge, AppOps Background Jail, and BPF chain3 network isolation in pure Java.
 
 - [GitFox](https://gitlab.com/terrakok/gitlab-client)
 
