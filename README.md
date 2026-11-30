@@ -703,7 +703,7 @@
 
 - [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker)
 
-    - Rootless Android & HyperOS debloater and background firewall running over on-device ADB-over-TLS wireless debugging in pure Java.
+    - Rootless, PC-free Android & HyperOS debloater and background firewall with a built-in Wireless Debugging Auto-Bridge, AppOps Background Jail, and BPF chain3 network isolation in pure Java.
 
 - [GitFox](https://gitlab.com/terrakok/gitlab-client)
 
