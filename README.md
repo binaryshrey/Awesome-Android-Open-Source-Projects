@@ -361,6 +361,10 @@
 - [Petals](https://github.com/LeoColman/Petals)
 
     - The Open Source app Petals aims to help its users to either quit weed, reduce usage or simply know how much they're using. 
+
+- [PillLog](https://github.com/inchigor/PillLog)
+
+    - Offline medication diary and pill reminder with grouped notifications, intake history, fractional stock tracking, PDF/CSV export and encrypted local backups; no INTERNET permission, ads or trackers.
     
 - [Runnerup](https://github.com/jonasoreland/runnerup)
     
