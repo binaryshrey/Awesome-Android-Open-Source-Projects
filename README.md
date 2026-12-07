@@ -319,6 +319,10 @@
 
     - Currency Exchange App displays real-time currency rates, shows a chart for any currency pair. 
     
+- [WalletQ](https://github.com/Dr-SuBZeRo/WalletQ)
+    
+    - WalletQ is a free, open-source personal finance app for Android, built with Kotlin and Jetpack Compose. It supports income, expenses, transfers, accounts, independent personal and business profiles, budgets, reports, multi-currency balances, and encrypted backups. It is privacy-focused and offline-first, with local data storage and no ads, subscriptions, or mandatory registration.
+    
 - [bither-android](https://github.com/bither/bither-android)
  
     - Bither is a simple and secure Bitcoin wallet!
