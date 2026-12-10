@@ -697,6 +697,10 @@
     
 ### :hammer_and_wrench: Tools
 
+- [AndCode](https://github.com/yuga-hashimoto/and-code)
+
+    - Native Kotlin/Jetpack Compose Android app that runs AI coding agents (OpenCode, Claude Code, Codex, and Antigravity) directly on-device without root, with built-in terminal, diff viewer, Git tools, and MCP server management.
+
 - [GitFox](https://gitlab.com/terrakok/gitlab-client)
 
     - Client to manage GitLab projects. Clean Architecture implementation
