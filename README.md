@@ -205,6 +205,10 @@
 
     - The project in this repository contains the Wire for Android client project. 
 
+- [yoio](https://github.com/bitchballout/yoio-bot)
+
+    - Brazilian open-source (MIT) rule-based chatbot for Android (native Java) with no AI/LLM. It learns from conversation, offers optional username/magic-link login, and searches public online sources to answer. APK in GitHub releases; website: https://yoio.is-a.software
+ 
 - [forem-Dev](https://github.com/forem/DEV-Android)
 
     - The is in official Dev.to Android App. Dev.to is a community for Developers to engage with other Developers. 
