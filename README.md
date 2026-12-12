@@ -810,6 +810,10 @@
     
     - Small Android library to show PDF files
     
+- [BandLock](https://github.com/nourddinak/BandLock)
+
+    - Locks your Android phone to 5 GHz or 2.4 GHz Wi-Fi per network, no root. Kotlin and Jetpack Compose.
+
 ### :partly_sunny: Weather
 - [CoolWeather](https://github.com/akoufa/CoolWeather)
     
