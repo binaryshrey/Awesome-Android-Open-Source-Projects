@@ -284,6 +284,10 @@
 - [MovieMade](https://github.com/michaelbel/Movies)
 
     - Moviemade - easy way to discover popular movies. This is a simple TMDb client for Android with material design.
+
+- [ZeroLog Music](https://github.com/ZerologCH/native-music-player)
+
+    - Native Rust (`egui`/`wgpu`) open-source music player for Android 16 supporting local audio (FLAC/MP3/AAC/OGG/WAV), Spotify Connect, 10-band EQ, and live radio.
       
     
 ### :moneybag: Finance    
