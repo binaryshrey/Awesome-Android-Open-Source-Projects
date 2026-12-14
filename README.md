@@ -537,6 +537,10 @@
     
     - MoonShot is a SpaceX companion app to help you keep up with their launches. It uses the SpaceX API to fetch data.
     
+- [Noble Browser](https://github.com/harvatechs/Noble)
+
+    - DeGoogled Android browser replacing Chromium with the Ladybird engine (Kotlin, Jetpack Compose, C++20 JNI, MPL 2.0).
+
 - [Openfoodfacts-androidapp](https://github.com/openfoodfacts/openfoodfacts-androidapp)
     
     -  Native version of Open Food Facts on Android - Coders & Decoders welcome 
