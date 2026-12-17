@@ -281,6 +281,10 @@
     
     - TvFlix android app using Dagger Hilt, Coroutines, Jetpack(Room, ViewModel, Paging, LiveData) based on MVVM architecture purely written in Kotlin.
 
+- [Ondune](https://github.com/LexianLix/ondune)
+    
+    - 6MB native Android music client with liquid-glass vinyl UI, word-by-word bilingual lyrics, 32-bit DSP, podcasts and Navidrome support. Zero ads.
+
 - [MovieMade](https://github.com/michaelbel/Movies)
 
     - Moviemade - easy way to discover popular movies. This is a simple TMDb client for Android with material design.
