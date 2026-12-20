@@ -697,6 +697,10 @@
     
 ### :hammer_and_wrench: Tools
 
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go)
+
+    - Open-source Android AI coding workstation combining native ARM64 Codex CLI, a no-root Skydive-class background virtual display, a BYOK Dot/Muse cloud companion, guided wireless debugging auto-setup, and bundled self-compiling APK source.
+
 - [GitFox](https://gitlab.com/terrakok/gitlab-client)
 
     - Client to manage GitLab projects. Clean Architecture implementation
