@@ -654,6 +654,9 @@
     
     - A modern, easy and customizable app manager for Android with Material Design 
 
+- [Mohnish Island](https://github.com/mohnish-ydv/mohnish-island)
+
+    - Dynamic Island-style live-activity pill for Android with music controls, charging details, messages, an offline scanner and focus tools. Free and open source (MIT) with no INTERNET permission.
 - [Notes-Central](https://github.com/vidit135g/Notes-Central)
     
     - Simple note taking app. 
