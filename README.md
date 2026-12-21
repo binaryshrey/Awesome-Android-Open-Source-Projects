@@ -717,6 +717,10 @@
     
     - Android screen filter app for night time phone use. 
 
+- [SkyPilot](https://github.com/omarourrami0-droid/skypilot-android)
+
+    - Open-source on-device Android voice & vision AI phone pilot (Kotlin & Jetpack Compose) supporting Gemini Live, OpenAI Realtime, Claude, OpenRouter, and local Ollama with 39 OS tools and code-enforced security.
+
 - [SoundRecorder](https://github.com/dkim0419/SoundRecorder)
     
     - A simple sound recording app implementing Material Design 
