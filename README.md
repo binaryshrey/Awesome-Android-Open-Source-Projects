@@ -235,7 +235,11 @@
 - [IReader](https://github.com/IReaderorg/IReader)
 
     - IReader is a next-generation e-book reader, 100% open source, highly customizable, and designed for smooth reading and library management.  
- 
+
+- [Manga Translator](https://github.com/jedzqer/manga-translator-android)
+
+    - Open-source Android manga translator and reader: detects bubbles and free text on-device, uses local or cloud OCR with AI translation (text or vision models), and typesets the translation back onto the pages. Supports manga library batch translation, webtoon reading and an overlay translator. Bring your own AI API key (AGPL-3.0).
+
 ### :movie_camera: Entertainment
 - [AntennaPod](https://github.com/AntennaPod/AntennaPod)
     
