@@ -261,6 +261,10 @@
     
     - A material designed music player for Android 
     
+- [Shyntax Audio](https://github.com/PedjoeangSolo/shyntax-audio)
+    
+    - Open-source local music player (Kotlin, Compose, Media3) with an opt-in Rust DSP engine: 31-band biquad EQ, parametric EQ, resampler, limiter and honest USB DAC diagnostics.
+
 - [Shuttle](https://github.com/timusus/Shuttle)
     
     - Shuttle is an open source, local music player for Android.
