@@ -719,7 +719,7 @@
 
 - [SkyPilot](https://github.com/omarourrami0-droid/skypilot-android)
 
-    - Open-source on-device Android voice & vision AI phone pilot (Kotlin & Jetpack Compose) supporting Gemini Live, OpenAI Realtime, Claude, OpenRouter, and local Ollama with 39 OS tools and code-enforced security.
+    - Talk to your Android phone and it does the tapping, in your real apps. Finishes the task, checks the result, then stops. Works with a free Gemini key, OpenAI, Claude, OpenRouter, or Ollama on your own computer. Includes an MCP server for Claude Code and Cursor. MIT.
 
 - [SoundRecorder](https://github.com/dkim0419/SoundRecorder)
     
