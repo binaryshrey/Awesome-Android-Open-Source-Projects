@@ -269,6 +269,8 @@
     
     - A light-weight and minimalist music player for Android 
     
+- [VEXON MUSIC](https://github.com/saha-likhon/VEXON-MUSIC)
+- Free offline music player with playlists, equalizer, lyrics, bookmarks and A-B loop. No ads, no account.
 - [Timber](https://github.com/naman14/Timber)
     
     - Material Design Music Player
