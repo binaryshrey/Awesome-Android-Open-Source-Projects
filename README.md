@@ -610,6 +610,10 @@
 
     
 ### :rocket: Productivity     
+- [Annapurna](https://github.com/ShashankS1011/Annapurna)
+
+    - Offline-first recipe vault, weekly meal planner, and grocery assistant with Material 3 spice themes.
+
 - [OSSAVE](https://github.com/mukuldeep/OSSAVE)
 
     - Open Source Simple Android Video Editor
