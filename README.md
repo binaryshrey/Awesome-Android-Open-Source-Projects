@@ -763,6 +763,10 @@
     
     - Password management solution for individuals, teams, and business organizations written in C# with Xamarin Android, Xamarin iOS, and Xamarin Forms. 
 
+- [Dilobra](https://github.com/junaidman/dilobra)
+
+    - A Kotlin browser based on DuckDuckGo for Android. Its site controls let you inspect blocked requests and pause ad blocking for individual sites.
+
 - [KeyPass](https://github.com/yogeshpaliyal/KeyPass)
     
     - Offline Password manager for android, build in compose and material you, support backup encrypted database, etc.
