@@ -241,6 +241,10 @@
     
     - This is the official repository of AntennaPod, the easy-to-use, flexible and open-source podcast manager for Android.
 
+- [Hibiki](https://github.com/zephyrenf/Hibiki)
+    
+    - A free, open-source Android music player with streaming playback, word-by-word synced lyrics, a studio equalizer, offline downloads and Material You design. No ads, no accounts, no tracking.
+
 - [Jetcaster](https://github.com/android/compose-samples/tree/master/Jetcaster)
     
     - Jetcaster is a sample podcast app, built with Jetpack Compose. The goal of the sample is to showcase dynamic theming and full featured architecture.
