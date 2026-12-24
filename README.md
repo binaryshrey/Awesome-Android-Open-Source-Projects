@@ -234,7 +234,11 @@
       
 - [IReader](https://github.com/IReaderorg/IReader)
 
-    - IReader is a next-generation e-book reader, 100% open source, highly customizable, and designed for smooth reading and library management.  
+    - IReader is a next-generation e-book reader, 100% open source, highly customizable, and designed for smooth reading and library management.
+    
+    - [Ciallo Reader](https://github.com/roxycon-dev/Ciallo-Reader)
+  
+    -     - Android novel, manga & ebook reader supporting TXT, EPUB and CBZ, with multi-source search, downloads, offline reading and WebDAV sync, built with Kotlin and Jetpack Compose.  
  
 ### :movie_camera: Entertainment
 - [AntennaPod](https://github.com/AntennaPod/AntennaPod)
