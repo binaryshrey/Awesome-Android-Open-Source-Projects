@@ -253,6 +253,10 @@
     
     - Movie Android App written in Kotlin, MVVM, RxJava, Android Architecture Components. 
     
+- [LibreShorts](https://github.com/harvatechs/LibreShorts)
+
+    - Open-source, portrait-only YouTube Shorts viewer for Android with zero tracking, no Google account, and built-in usage timers (GPL-3.0, forked from LibreTube).
+
 - [NewPipe](https://github.com/TeamNewPipe/NewPipe)
     
     - A libre lightweight streaming front-end for Android. 
