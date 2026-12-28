@@ -269,8 +269,8 @@
     
     - A light-weight and minimalist music player for Android 
     
-- [VEXON MUSIC](https://github.com/saha-likhon/VEXON-MUSIC)
-- Free offline music player with playlists, equalizer, lyrics, bookmarks and A-B loop. No ads, no account.
+- [Shirabe](https://github.com/saha-likhon/shirabe)
+  - Free, open-source music player — online streaming + offline library, synced lyrics, studio equalizer, visualizer and downloads. No ads. [GPL-3.0]
 - [Timber](https://github.com/naman14/Timber)
     
     - Material Design Music Player
@@ -611,7 +611,9 @@
 
 
     
-### :rocket: Productivity     
+### :rocket: Productivity
+- [Nabbo](https://github.com/saha-likhon/nabbo)
+  - Free, open-source offline note app with voice notes, photo notes, PIN lock and themes. No ads, no account. [GPL-3.0]     
 - [OSSAVE](https://github.com/mukuldeep/OSSAVE)
 
     - Open Source Simple Android Video Editor
@@ -753,6 +755,8 @@
     
     
 ### :gear: Utilities
+- [Nokshi Keyboard](https://github.com/saha-likhon/nokshi-keyboard)
+  - Free, open-source Android keyboard with English and Bangla typing, offline voice typing, clipboard history and themes. No ads, no tracking. [GPL-3.0]
 - [AnotherMonitor](https://github.com/AntonioRedondo/AnotherMonitor)
     
     - Monitors and records the CPU and memory usage of Android devices
