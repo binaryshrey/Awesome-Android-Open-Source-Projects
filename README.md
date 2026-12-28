@@ -613,7 +613,7 @@
     
 ### :rocket: Productivity
 - [Nabbo](https://github.com/saha-likhon/nabbo)
-  - Free, open-source offline note app with voice notes, photo notes, PIN lock and themes. No ads, no account. [GPL-3.0]     
+  - Free, open-source video and audio downloader for Android. No ads, no account. [GPL-3.0]     
 - [OSSAVE](https://github.com/mukuldeep/OSSAVE)
 
     - Open Source Simple Android Video Editor
@@ -756,7 +756,7 @@
     
 ### :gear: Utilities
 - [Nokshi Keyboard](https://github.com/saha-likhon/nokshi-keyboard)
-  - Free, open-source Android keyboard with English and Bangla typing, offline voice typing, clipboard history and themes. No ads, no tracking. [GPL-3.0]
+  - Free, open-source Bangla keyboard for Android — Avro phonetic, Jatiya and Probhat layouts, Banglish, emoji, GIFs and themes. No ads, no tracking. [Apache-2.0]
 - [AnotherMonitor](https://github.com/AntonioRedondo/AnotherMonitor)
     
     - Monitors and records the CPU and memory usage of Android devices
